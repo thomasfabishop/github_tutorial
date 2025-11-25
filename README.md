@@ -4,6 +4,8 @@ YYYYYYYYYYYYY
 
 NNNNNNNNNN
 
+yyyy
+
 Welcome to the PAHGISL's introductory session on GitHub! This guide will help you set up your environment and understand the basics of version control without getting technical.
 
 ## ✅ Prerequisites (Complete Before Session)
